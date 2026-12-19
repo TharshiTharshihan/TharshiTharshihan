@@ -23,7 +23,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary><b>🧰 Stack</b></summary>
 <br/>
 
@@ -33,7 +33,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
@@ -45,7 +45,7 @@
 
 </details>
 
-<details>
+<details open>
 <summary><b>🟩 Activity</b></summary>
 <br/>
 
@@ -53,7 +53,7 @@
   <img src="https://www.gitskins.com/api/section/heatmap?username=tharshitharshihan&theme=neon" alt="tharshitharshihan contribution activity" />
 </p>
 
-</details>
+</details open>
 
 <details>
 <summary><b>👋 Say hello</b></summary>
@@ -63,6 +63,6 @@
   <img src="https://www.gitskins.com/api/section/social?username=tharshitharshihan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155969441%3Fv%3D4" alt="tharshitharshihan social visual" />
 </p>
 
-</details>
+</details open>
 
 <p align="center"><sub>R. Tharshihan · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
