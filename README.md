@@ -1,25 +1,68 @@
-## Hi there 👋 It's me Tharshihan
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/hero?username=tharshitharshihan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155969441%3Fv%3D4" alt="tharshitharshihan hero visual" />
+</p>
 
-Computer Engineering Undergraduate 
-<img align="right" width="370" height="290" src="https://i.pinimg.com/originals/47/f0/34/47f0342cec72b800463bf003eac1257e.gif">                                                 
-- 🎓 Computer Engineering Undergraduate
-Currently studying at the University of Ruhuna.
+<p align="center"><b>R. Tharshihan</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-- 🌱 Looking for an Internship
-Seeking opportunities to apply and enhance my skills.
+<p align="center"><a href="https://github.com/tharshitharshihan">GitHub</a></p>
 
-- 💬 Ask Me About Tech
-Passionate about technology and open to discussions.
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-- 📫 How to Reach Me:
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=tharshitharshihan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155969441%3Fv%3D4" alt="tharshitharshihan projects visual" />
+</p>
 
-<br /> [<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)" />](mailto:tharshihan2000@gmail.com) [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/tharshihan-r-439653300/)
+- [n8n-job-search-autopilot](https://github.com/TharshiTharshihan/n8n-job-search-autopilot) · ★ 0
+- [n8n-daily-tech-digest](https://github.com/TharshiTharshihan/n8n-daily-tech-digest) · ★ 0
+- [Mini-AI-Coding-Agent](https://github.com/TharshiTharshihan/Mini-AI-Coding-Agent) · ★ 0
+- [voting-microservice-system](https://github.com/TharshiTharshihan/voting-microservice-system) · ★ 0
+- [Documind](https://github.com/TharshiTharshihan/Documind) · ★ 0
+- [HR_Managment](https://github.com/TharshiTharshihan/HR_Managment) · ★ 0
 
+</details>
 
-### I code in
-<img width="48" height="48" src="https://img.icons8.com/fluency/48/html-5.png" alt="html-5"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/css3.png" alt="css3"/> <img width="48" height="48" src="https://img.icons8.com/color/48/javascript--v1.png" alt="javascript--v1"/> <img width="48" height="48" src="https://img.icons8.com/color/48/react-native.png" alt="react-native"/> <img width="48" height="48" src="https://img.icons8.com/color-glass/48/bootstrap.png" alt="bootstrap"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/tailwind_css.png" alt="tailwind_css"/> <img width="48" height="48" src="https://img.icons8.com/color/48/c-programming.png" alt="c-programming"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/c-plus-plus-logo.png" alt="c-plus-plus-logo"/> <img width="48" height="48" src="https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png" alt="java-coffee-cup-logo--v1"/> <img width="48" height="48" src="https://img.icons8.com/color/48/python--v1.png" alt="python--v1"/> <img width="48" height="48" src="https://img.icons8.com/color/48/dart.png" alt="dart"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/node-js.png" alt="node-js"/> <img width="64" height="64" src="https://img.icons8.com/nolan/64/express-js.png" alt="express-js"/> <img width="48" height="48" src="https://img.icons8.com/color/48/mongo-db.png" alt="mongo-db"/><img width="48" height="48" src="https://img.icons8.com/color/48/mysql-logo.png" alt="mysql-logo"/> <img width="48" height="48" src="https://img.icons8.com/color/48/firebase.png" alt="firebase"/>
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=tharshitharshihan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155969441%3Fv%3D4" alt="tharshitharshihan stack visual" />
+</p>
 
-### IDE and Tools I Use
-<img height="50" width="50" src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png"/>  <img height="50" width="50" src="https://img.icons8.com/color/48/000000/pycharm.png"/> <img width="48" height="48" src="https://img.icons8.com/color/48/intellij-idea.png" alt="intellij-idea"/> <img width="48" height="48" src="https://img.icons8.com/color/48/android-studio--v3.png" alt="android-studio--v3"/> <img height="50" width="50" src="https://img.icons8.com/color/50/000000/git.png"/>  <img height="50" src="https://img.icons8.com/officel/480/null/java-eclipse.png"/> <img width="48" height="48" src="https://img.icons8.com/color/48/figma--v1.png" alt="figma--v1"/> <img width="48" height="48" src="https://img.icons8.com/color/48/adobe-photoshop--v1.png" alt="adobe-photoshop--v1"/> 
+</details>
 
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>33</b> public repositories, <b>0</b> stars, <b>155</b> contributions in the last year, a longest streak of <b>6</b> days and <b>1</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=tharshitharshihan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155969441%3Fv%3D4" alt="tharshitharshihan stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=tharshitharshihan&theme=neon" alt="tharshitharshihan contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=tharshitharshihan&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F155969441%3Fv%3D4" alt="tharshitharshihan social visual" />
+</p>
+
+</details>
+
+<p align="center"><sub>R. Tharshihan · Everything hub generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
